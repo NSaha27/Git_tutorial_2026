@@ -1,1 +1,2 @@
 This is the first message of this file.
+This is the second message of this file.
